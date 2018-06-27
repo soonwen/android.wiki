@@ -9,9 +9,8 @@ Welcome to the android wiki!
 
 
 运行效果如下：
+![首页](http://192.144.129.98:10890/imgsrv/datapicker/1_0.png)
 
-![第一页](http://192.144.129.98:10890/imgsrv/datapicker/1_0.png)
+![选择月格式](http://192.144.129.98:10890/imgsrv/datapicker/1_1.png)
 
-![选择月](http://192.144.129.98:10890/imgsrv/datapicker/1_1.png)
-
-![选择日](http://192.144.129.98:10890/imgsrv/datapicker/1_2.png)
+![选择日格式](http://192.144.129.98:10890/imgsrv/datapicker/1_2.png)
